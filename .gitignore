@@ -18,3 +18,13 @@ node_modules/
 # Stale npm lockfile (project uses pnpm)
 package-lock.json
 config.bat
+
+# Environment variables & secrets (added by GitHub Guardian)
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
